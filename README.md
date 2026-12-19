@@ -37,16 +37,20 @@ Valorizo a organização, a documentação clara, a qualidade do código e a evo
 
 ### Ferramentas
 
+![Excel](https://img.shields.io/badge/Excel-008000?style=for-the-badge)
 ![PowerBI](https://img.shields.io/badge/Power%20BI-D9B300?style=for-the-badge&logo=bookmeter&logoColor=white)
 ![SQLserver](https://img.shields.io/badge/SQLserver-00A4EF?style=for-the-badge)
 ![Figma](https://img.shields.io/badge/figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
 ![Git](https://img.shields.io/badge/git-F03C2E?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-000000?style=for-the-badge&logo=github&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-ffffff?style=for-the-badge&logo=notion&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-008000?style=for-the-badge)
+![Vercel](https://img.shields.io/badge/vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
 ![Esp32](https://img.shields.io/badge/ESP%2032-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
 ![Thinger.io](https://img.shields.io/badge/Thinger.io-132533?style=for-the-badge)
+![PlatformIo](https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white)
 
 </div>
 
@@ -73,3 +77,5 @@ Valorizo a organização, a documentação clara, a qualidade do código e a evo
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/pablopereira70/)
 [![Gmail](https://img.shields.io/badge/Gmail-C5221f?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pabloleonpereira70@gmail.com)
+[![Lichess](https://img.shields.io/badge/Lichess-000000?style=for-the-badge&logo=Lichess&logoColor=white)](https://lichess.org/@/Leonzin7)
+[![Chess](https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chess.com&logoColor=white)](https://www.chess.com/member/leonzin7)
